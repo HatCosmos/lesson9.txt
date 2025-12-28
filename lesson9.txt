@@ -1,0 +1,37 @@
+# Задание №1
+# Сколько различных чисел среди N чисел
+
+N = int(input())
+nums = list(map(int, input().split()))
+print(len(set(nums)))
+
+
+# Задание №2
+# Два списка чисел, каждое число на отдельной строке.
+# Вывести, сколько чисел содержится одновременно в обоих списках.
+
+n1 = int(input())
+set1 = set()
+for _ in range(n1):
+    set1.add(int(input()))
+
+n2 = int(input())
+set2 = set()
+for _ in range(n2):
+    set2.add(int(input()))
+
+print(len(set1 & set2))
+
+
+# Задание №3
+# Для каждого числа вывести YES, если уже встречалось, иначе NO
+
+seq = list(map(int, input().split()))
+seen = set()
+
+for x in seq:
+    if x in seen:
+        print("YES")
+    else:
+        print("NO")
+        seen.add(x)
